@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luyện gõ 10 ngón</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p class="phone-note">Trang này cần bàn phím thật. Bạn hãy mở trên máy tính nhé.</p>
+
+  <div class="app">
+    <header>
+      <h1>Luyện gõ 10 ngón</h1>
+      <nav id="lessonNav" aria-label="Chọn bài"></nav>
+      <button id="toggleKeyboard" type="button">Ẩn bàn phím</button>
+    </header>
+
+    <main>
+      <div class="info">
+        <h2 id="lessonTitle"></h2>
+        <dl class="stats">
+          <div><dt>Tốc độ</dt><dd><span id="liveWpm">–</span> WPM</dd></div>
+          <div><dt>Chính xác</dt><dd id="liveAcc">–</dd></div>
+          <div><dt>Thời gian</dt><dd id="liveTime">0:00</dd></div>
+        </dl>
+      </div>
+      <p id="status" class="status" role="status"></p>
+
+      <section id="practice">
+        <div id="text" class="text" aria-label="Chữ cần gõ"></div>
+        <p class="hint">
+          <span>Gõ <kbd id="hintKey"></kbd></span>
+          <strong id="hintFinger"></strong>
+          <span class="shortcut"><kbd>Esc</kbd> làm lại</span>
+        </p>
+        <div id="keyboardArea">
+          <div id="keyboard" class="keyboard" aria-hidden="true"></div>
+          <ul id="legend" class="legend" aria-hidden="true"></ul>
+        </div>
+      </section>
+
+      <section id="result" class="result" hidden>
+        <h3 id="resultTitle"></h3>
+        <p id="resultNote"></p>
+        <dl class="scores">
+          <div><dt>Tốc độ</dt><dd><span id="resWpm"></span> <small>WPM</small></dd></div>
+          <div><dt>Độ chính xác</dt><dd id="resAcc"></dd></div>
+          <div><dt>Thời gian</dt><dd id="resTime"></dd></div>
+        </dl>
+        <p id="weakKeys" class="weak"></p>
+        <div class="actions">
+          <button id="retry" type="button">Làm lại <kbd>Esc</kbd></button>
+          <button id="next" type="button">Bài tiếp <kbd>Enter</kbd></button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="lessons.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
